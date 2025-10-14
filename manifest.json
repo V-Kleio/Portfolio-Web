@@ -1,0 +1,18 @@
+{
+    "name": "Rafael Marchel Darma Wijaya Portfolio",
+    "short_name": "RW Portfolio",
+    "description": "Web portfolio Rafael",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#1f2833",
+    "theme_color": "#66fcf1",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "avatar.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}
