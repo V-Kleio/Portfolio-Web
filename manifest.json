@@ -2,7 +2,7 @@
     "name": "Rafael Marchel Darma Wijaya Portfolio",
     "short_name": "RW Portfolio",
     "description": "Web portfolio Rafael",
-    "start_url": "/",
+    "start_url": "https://v-kleio.github.io/Portfolio-Web/",
     "display": "standalone",
     "background_color": "#1f2833",
     "theme_color": "#66fcf1",
